@@ -4,35 +4,35 @@
 
 ## 玩法与下载
 
-### 窗台农场
+### 星露谷风种田
 
 在 B 站首页的视频封面上翻土、播种、浇水和收获，也能钓取视频。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v1.0.0/BiliMash-window-farm-v1.0.0.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-stardew-farm)
+[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v1.0.1/BiliMash-window-farm-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-stardew-farm)
 
-### 珊瑚塔防
+### 植物大战僵尸风塔防
 
 B 站首页塔防。部署原创珊瑚装置、收集能量珠，守护五张推荐视频。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-reef-defense/releases/download/v1.0.0/BiliMash-reef-defense-v1.0.0.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-reef-defense)
+[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-reef-defense/releases/download/v1.0.1/BiliMash-reef-defense-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-reef-defense)
 
-### 纸团弹射队
+### 愤怒的小鸟风弹射
 
 B 站首页弹射游戏。用折信和纸箭挑战原创纸艺关卡。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-paper-launch/releases/download/v1.0.0/BiliMash-paper-launch-v1.0.0.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-paper-launch)
+[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-paper-launch/releases/download/v1.0.1/BiliMash-paper-launch-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-paper-launch)
 
-### 霓虹演习场
+### CS:GO 风射击演习
 
 B 站首页光学装置演习。包含首页闯关、校准信标、守护视频和护送 UP。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-neon-range/releases/download/v1.0.0/BiliMash-neon-range-v1.0.0.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-neon-range)
+[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-neon-range/releases/download/v1.0.1/BiliMash-neon-range-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-neon-range)
 
-### 棱镜生物志
+### 宝可梦风精灵捕捉
 
 在 B 站首页和视频搜索中发现、收录原创棱镜生物。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-prism-creatures/releases/download/v1.0.0/BiliMash-prism-creatures-v1.0.0.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-prism-creatures)
+[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-prism-creatures/releases/download/v1.0.1/BiliMash-prism-creatures-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-prism-creatures)
 
 ## 在 Chrome 安装
 
