@@ -1,44 +1,54 @@
 # BiliMash 插件合集
 
-五款用于 B 站桌面网页版的 Chrome 插件。挑一个感兴趣的玩法，点「下载安装 ZIP」。
+五款用于 B 站桌面网页版的 Chrome 插件。选一个玩法，点绿色的 **下载 ZIP** 按钮即可。
 
-## 玩法与下载
+[种田](#星露谷风种田) · [塔防](#植物大战僵尸风塔防) · [弹射](#愤怒的小鸟风弹射) · [射击](#csgo-风射击演习) · [捕捉](#宝可梦风精灵捕捉) · [Chrome 安装步骤](#在-chrome-安装)
 
-### 星露谷风种田
+以下截图来自 `v1.0.1` 扩展在 Chrome 中的实际玩法，页面使用示例视频封面。
 
-在 B 站首页的视频封面上翻土、播种、浇水和收获，也能钓取视频。
+## 星露谷风种田
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v1.0.1/BiliMash-window-farm-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-stardew-farm)
+**上手玩法**　点「进入农场」，用锄头翻开视频封面。播种、浇水，再点睡觉推进一天。作物成熟后右键收获。
 
-### 植物大战僵尸风塔防
+[![下载星露谷风种田 ZIP](media/download-zip.png)](https://github.com/wynicetomeetyou/BiliMash-stardew-farm/releases/download/v1.0.1/BiliMash-window-farm-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [详细玩法与源码](https://github.com/wynicetomeetyou/BiliMash-stardew-farm)
 
-B 站首页塔防。部署原创珊瑚装置、收集能量珠，守护五张推荐视频。
+![视频封面上两块成熟的樱桃萝卜田和底部种田工具栏](media/window-farm.jpg)
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-reef-defense/releases/download/v1.0.1/BiliMash-reef-defense-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-reef-defense)
+## 植物大战僵尸风塔防
 
-### 愤怒的小鸟风弹射
+**上手玩法**　进入塔防并点「开始本局」。选底部的潮灯或脉冲塔，点封面上的空格部署，再收集落下的能量珠。
 
-B 站首页弹射游戏。用折信和纸箭挑战原创纸艺关卡。
+[![下载植物大战僵尸风塔防 ZIP](media/download-zip.png)](https://github.com/wynicetomeetyou/BiliMash-reef-defense/releases/download/v1.0.1/BiliMash-reef-defense-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [详细玩法与源码](https://github.com/wynicetomeetyou/BiliMash-reef-defense)
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-paper-launch/releases/download/v1.0.1/BiliMash-paper-launch-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-paper-launch)
+![布置了潮灯、脉冲塔和晶盾的防线正在抵御潜航器](media/reef-defense.jpg)
 
-### CS:GO 风射击演习
+## 愤怒的小鸟风弹射
 
-B 站首页光学装置演习。包含首页闯关、校准信标、守护视频和护送 UP。
+**上手玩法**　选一张封面当战场，往目标的反方向拉住弹弓，再松手发射，击倒纸艺堡垒上的章怪。
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-neon-range/releases/download/v1.0.1/BiliMash-neon-range-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-neon-range)
+[![下载愤怒的小鸟风弹射 ZIP](media/download-zip.png)](https://github.com/wynicetomeetyou/BiliMash-paper-launch/releases/download/v1.0.1/BiliMash-paper-launch-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [详细玩法与源码](https://github.com/wynicetomeetyou/BiliMash-paper-launch)
 
-### 宝可梦风精灵捕捉
+![向后拉动画面底部的弹弓，瞄准视频封面上的纸艺堡垒](media/paper-launch.jpg)
 
-在 B 站首页和视频搜索中发现、收录原创棱镜生物。
+## CS:GO 风射击演习
 
-[下载安装 ZIP](https://github.com/wynicetomeetyou/BiliMash-prism-creatures/releases/download/v1.0.1/BiliMash-prism-creatures-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [源码与玩法说明](https://github.com/wynicetomeetyou/BiliMash-prism-creatures)
+**上手玩法**　进入后选择演习模式。以「校准信标」为例，先点一张封面作为信标，再开始回合。左键发出脉冲，按 `R` 充能。
+
+[![下载 CS:GO 风射击演习 ZIP](media/download-zip.png)](https://github.com/wynicetomeetyou/BiliMash-neon-range/releases/download/v1.0.1/BiliMash-neon-range-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [详细玩法与源码](https://github.com/wynicetomeetyou/BiliMash-neon-range)
+
+![校准信标回合中的封面目标、准星和右下角光学装置](media/neon-range.jpg)
+
+## 宝可梦风精灵捕捉
+
+**上手玩法**　点「开始探索」，选一只初始伙伴，再点视频封面遇见棱镜生物。可以指挥伙伴行动，也可以投出捕获匣。
+
+[![下载宝可梦风精灵捕捉 ZIP](media/download-zip.png)](https://github.com/wynicetomeetyou/BiliMash-prism-creatures/releases/download/v1.0.1/BiliMash-prism-creatures-v1.0.1.zip) · [展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/) · [详细玩法与源码](https://github.com/wynicetomeetyou/BiliMash-prism-creatures)
+
+![视频封面旁的 3D 伙伴与野生生物，以及投出捕获匣的操作按钮](media/prism-creatures.jpg)
 
 ## 在 Chrome 安装
 
-1. 把下载的 ZIP 全部解压。
+1. 下载想玩的插件 ZIP，全部解压。
 2. 在桌面 Chrome 地址栏输入 `chrome://extensions`，开启「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择含有 `manifest.json` 的文件夹。
-4. 打开或刷新 B 站。体验时只启用一个 BiliMash 主题。
-
-安装 ZIP 已包含运行素材。安装后如何进入游戏，可以看对应插件的玩法说明。
+3. 点「加载已解压的扩展程序」，选择直接含有 `manifest.json` 的文件夹。
+4. 打开或刷新 B 站。同一页面只启用一个 BiliMash 主题。
